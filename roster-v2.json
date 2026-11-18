@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "businessDate": "2026-11-11",
-  "shiftVersion": 59,
-  "updatedAt": "2026-11-11T18:52:18+09:00",
+  "businessDate": "2026-11-18",
+  "shiftVersion": 60,
+  "updatedAt": "2026-11-18T19:26:06+09:00",
   "operationMode": "normal",
   "parts": [
     {
@@ -16,17 +16,9 @@
   ],
   "casts": [
     {
-      "name": "うく゛いす",
-      "gender": "female",
-      "order": 1,
-      "parts": [
-        2
-      ]
-    },
-    {
       "name": "うみ0x0",
       "gender": "female",
-      "order": 2,
+      "order": 1,
       "parts": [
         1,
         2
@@ -35,17 +27,26 @@
     {
       "name": "カサネﾁｬﾝ",
       "gender": "female",
+      "order": 2,
+      "parts": [
+        2
+      ]
+    },
+    {
+      "name": "たそーん",
+      "gender": "female",
       "order": 3,
       "parts": [
         1
       ]
     },
     {
-      "name": "たそーん",
+      "name": "ゆてちう",
       "gender": "female",
       "order": 4,
       "parts": [
-        1
+        1,
+        2
       ]
     },
     {
@@ -58,7 +59,7 @@
       ]
     },
     {
-      "name": "_mase",
+      "name": "meeeetaro",
       "gender": "female",
       "order": 6,
       "parts": [
@@ -71,7 +72,8 @@
       "gender": "female",
       "order": 7,
       "parts": [
-        1
+        1,
+        2
       ]
     },
     {
@@ -79,28 +81,20 @@
       "gender": "female",
       "order": 8,
       "parts": [
-        2
-      ]
-    },
-    {
-      "name": "【シキ】",
-      "gender": "female",
-      "order": 9,
-      "parts": [
         1,
         2
       ]
     },
     {
-      "name": "翠琴_みこと",
+      "name": "藍兎_aito",
       "gender": "female",
-      "order": 10,
+      "order": 9,
       "parts": [
-        2
+        1
       ]
     },
     {
-      "name": "オカモト",
+      "name": "あ ん じ ー 。",
       "gender": "male",
       "order": 1,
       "parts": [
@@ -108,34 +102,26 @@
       ]
     },
     {
-      "name": "ふしまち",
+      "name": "＊とあ＊",
       "gender": "male",
       "order": 2,
+      "parts": [
+        2
+      ]
+    },
+    {
+      "name": "Knantoka_san",
+      "gender": "male",
+      "order": 3,
       "parts": [
         1,
         2
       ]
     },
     {
-      "name": "4ng1e_ev",
-      "gender": "male",
-      "order": 3,
-      "parts": [
-        2
-      ]
-    },
-    {
-      "name": "apa00",
-      "gender": "male",
-      "order": 4,
-      "parts": [
-        1
-      ]
-    },
-    {
       "name": "kaede8910",
       "gender": "male",
-      "order": 5,
+      "order": 4,
       "parts": [
         1,
         2
@@ -144,7 +130,7 @@
     {
       "name": "neko1543",
       "gender": "male",
-      "order": 6,
+      "order": 5,
       "parts": [
         1,
         2
@@ -153,7 +139,7 @@
     {
       "name": "shikimi_zousui",
       "gender": "male",
-      "order": 7,
+      "order": 6,
       "parts": [
         1,
         2
