@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "businessDate": "2026-11-18",
-  "shiftVersion": 60,
-  "updatedAt": "2026-11-18T19:26:06+09:00",
+  "businessDate": "2026-12-02",
+  "shiftVersion": 61,
+  "updatedAt": "2026-12-02T16:23:45+09:00",
   "operationMode": "normal",
   "parts": [
     {
@@ -33,7 +33,7 @@
       ]
     },
     {
-      "name": "たそーん",
+      "name": "ほし_hoshi",
       "gender": "female",
       "order": 3,
       "parts": [
@@ -50,7 +50,7 @@
       ]
     },
     {
-      "name": "ろくじゅーいち",
+      "name": "muchimuchimm",
       "gender": "female",
       "order": 5,
       "parts": [
@@ -59,7 +59,7 @@
       ]
     },
     {
-      "name": "meeeetaro",
+      "name": "江戸モン",
       "gender": "female",
       "order": 6,
       "parts": [
@@ -68,7 +68,7 @@
       ]
     },
     {
-      "name": "mina0027",
+      "name": "翠琴_みこと",
       "gender": "female",
       "order": 7,
       "parts": [
@@ -77,18 +77,9 @@
       ]
     },
     {
-      "name": "muchimuchimm",
-      "gender": "female",
-      "order": 8,
-      "parts": [
-        1,
-        2
-      ]
-    },
-    {
       "name": "藍兎_aito",
       "gender": "female",
-      "order": 9,
+      "order": 8,
       "parts": [
         1
       ]
@@ -102,15 +93,16 @@
       ]
     },
     {
-      "name": "＊とあ＊",
+      "name": "オカモト",
       "gender": "male",
       "order": 2,
       "parts": [
+        1,
         2
       ]
     },
     {
-      "name": "Knantoka_san",
+      "name": "ふしまち",
       "gender": "male",
       "order": 3,
       "parts": [
@@ -119,16 +111,15 @@
       ]
     },
     {
-      "name": "kaede8910",
+      "name": "Luka_desu",
       "gender": "male",
       "order": 4,
       "parts": [
-        1,
-        2
+        1
       ]
     },
     {
-      "name": "neko1543",
+      "name": "kaede8910",
       "gender": "male",
       "order": 5,
       "parts": [
@@ -137,9 +128,18 @@
       ]
     },
     {
-      "name": "shikimi_zousui",
+      "name": "neko1543",
       "gender": "male",
       "order": 6,
+      "parts": [
+        1,
+        2
+      ]
+    },
+    {
+      "name": "shikimi_zousui",
+      "gender": "male",
+      "order": 7,
       "parts": [
         1,
         2
